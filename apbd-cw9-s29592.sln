@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "apbd-cw9-s29592", "apbd-cw9-s29592\apbd-cw9-s29592.csproj", "{E44ED63F-82CB-42B0-BD94-25FB993785DE}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversityTasksDbFirstApi", "UniversityTasksDbFirstApi\UniversityTasksDbFirstApi.csproj", "{E44ED63F-82CB-42B0-BD94-25FB993785DE}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
